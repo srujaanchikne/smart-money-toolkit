@@ -1,0 +1,15 @@
+{
+  "_note": "Illustrative sample products for demonstration only. Not real offers.",
+  "loans": [
+    {"name": "Sample Bank A Personal Loan", "apr": 0.064, "fee": 0, "min": 7500, "max": 25000},
+    {"name": "Sample Bank B Personal Loan", "apr": 0.079, "fee": 0, "min": 1000, "max": 35000},
+    {"name": "Sample Lender C (fee loan)", "apr": 0.059, "fee": 299, "min": 5000, "max": 50000},
+    {"name": "Sample Credit Union D", "apr": 0.099, "fee": 0, "min": 500, "max": 15000}
+  ],
+  "cards": [
+    {"name": "Sample 0% Balance Transfer 30m", "apr": 0.249, "promo_months": 30, "promo_apr": 0.0, "transfer_fee_pct": 0.034},
+    {"name": "Sample 0% Balance Transfer 18m (no fee)", "apr": 0.229, "promo_months": 18, "promo_apr": 0.0, "transfer_fee_pct": 0.0},
+    {"name": "Sample Low Rate Card", "apr": 0.099},
+    {"name": "Sample Standard Card", "apr": 0.249}
+  ]
+}
